@@ -1,0 +1,38 @@
+{
+    "name": "antigravity-ide-pet",
+    "displayName": "Antigravity IDE Pet",
+    "description": "Mi mascota con GIF local dentro del IDE.",
+    "version": "0.2.0",
+    "publisher": "local",
+    "engines": {
+        "vscode": "^1.85.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "activationEvents": [
+        "onview:antigravityPet.view"
+    ],
+    "main": "./extension.js",
+    "contributes": {
+        "viewsContainers": {
+            "activitybar": [
+                {
+                    "id": "antigravity-pet-container",
+                    "title": "Protogen",
+                    "icon": "cosas/icon.svg"
+                }
+            ]
+        },
+        "views": {
+            "antigravity-pet-container": [
+                {
+                    "type": "webview",
+                    "id": "antigravityPet.view",
+                    "name": "Winter",
+                    "icon": "cosas/icon.svg"
+                }
+            ]
+        }
+    }
+}
